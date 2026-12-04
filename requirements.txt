@@ -1,0 +1,18 @@
+# Data
+pandas
+numpy
+yfinance
+pandas-datareader   # Kenneth French data library
+openpyxl            # read/write .xlsx
+
+# Stats / regressions
+statsmodels
+scipy
+
+# Plotting
+matplotlib
+seaborn
+
+# Notebook
+ipykernel
+jupyter
